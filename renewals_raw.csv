@@ -1,0 +1,35 @@
+record_id,customer_id,domain,service,billing_cycle,amount,registered_on,renews_on,status,contact_email
+R001,C001,alnoortraders.example,Hosting,12,"PKR 12,500",8/5/2024,8/5/2026,Active,accounts@alnoortraders.example
+R002,C002,HTTPS://WWW.Karimfoods.example/,Domain,12 months,Rs. 3200,15/08/2023,15/08/2026,active,info@karimfoods.example
+R003,C003,www.punjabtex.example,SSL,yearly,"8,500/-",8/20/2025,8/20/2026,ACTIVE,it@punjabtex.example
+R004,C004, indusclinic.example ,Email,1,₨1500,3-Jan-25,3-Aug-26,Active,admin@indusclinic.example
+R005,C005,http://margallatravels.example/home,Hosting,annual,"Rs 18,000",25/12/2025,12/25/2026,Active,ops@margallatravels.example
+R006,C006,ravibooks.example.,Domain,24,"6,400",9/2/2024,9/2/2026,Active,owner@ravibooks.example
+R007,C007,SehatPharma.Example,Maintenance,quarterly,PKR 15000.00,10-Feb-25,8/10/2026,Suspended,billing@sehatpharma.example
+R008,C008,chenabmotors.example,Hosting,12,"22,000",18/08/2024,18/08/2026,Cancelled,chenab@chenabmotors.example
+R009,C009,orchardschool.example,Hosting,12,"-4,500",12/8/2025,8/12/2026,Refunded,principal@orchardschool.example
+R010,C010,falconlogistics.example,Hosting,12,"PKR 24,000",8/25/2025,8/25/2026,Active,finance@falconlogistics.example
+R011,C010,www.falconlogistics.example,hosting,12,"PKR 26,500",25/08/2025,25/08/2026,Active,finance@falconlogistics.example
+R012,C011,noorjewels.example,Domain,12,USD 45,8/28/2025,8/28/2026,Active,sales@noorjewels.example
+R013,C012,greenfieldagri.example,SSL,12,,8/14/2025,8/14/2026,Active,contact@greenfieldagri.example
+R014,C013,bluepeak.example,Email,monthly,Rs.2000,7/1/2025,5/8/2026,Active,hello@bluepeak.example
+R015,C014,zamanlaw.example,Domain,12,3500,31/01/2025,31/02/2026,Active,office@zamanlaw.example
+R016,C015,citybakers.example,Hosting,12,"PKR 11,000",2025-13-05,2026-13-05,Active,orders@citybakers.example
+R017,C001,alnoortraders.example,Hosting,12,"PKR 12,500",8/5/2024,8/5/2026,Active,accounts@alnoortraders.example
+R018,C016,https://hunzacrafts.example?ref=ad,Domain,1 year,"Rs 2,900",30-08-2024,30-08-2026,Pending,crafts@hunzacrafts.example
+R019,C017,sialkotsports.example,Maintenance,6,"45,000",3/1/2026,9/1/2026,Active,export@sialkotsports.example
+R020,C018,lahore opticals.example,Hosting,12,9000,8/19/2025,8/19/2026,Active,info@lahoreopticals.example
+R021,C019,mehranfurniture.example,SSL,12,"Rs 7,500",9/3/2025,9/3/2026,Active,mehran@mehranfurniture.example
+R022,C020,qasimsteel.example,Hosting,12,"PKR 30,000",8/2/2025,8/2/2026,Expired,qasim@qasimsteel.example
+R023,C021,www.apexacademy.example/,Email,3 months,4500,5/22/2026,22-Aug-26,Active,admin@apexacademy..example
+R024,C022,rehmandairy.example,Domain,12,Rs 3000,11/15/2025,11/15/2026,Active,
+R025,C023,kohistantours.example,Hosting,12,"₨ 14,750",29/02/2025,8/29/2026,Active,tours@kohistantours.example
+R026,C024,primeautos.example,Maintenance,1,"5,000",7/31/2026,31/08/2026,suspended,prime@primeautos.example
+R027,C025,safaprint.example,Domain,12,2800,12/25/2025,25/12/2026,Active,print@safaprint.example
+R028,C026,WWW.NEXAFIT.EXAMPLE,Hosting,12,"PKR 16,000",8/9/2025,8/9/2026,Active,Gym@NexaFit.Example
+R029,C027,tajmarble.example,SSL,12,N/A,10/1/2025,10/1/2026,Cancelled,taj@tajmarble.example
+R030,C028,umeedfoundation.example,Hosting,12,0,8/21/2025,8/21/2026,Active,help@umeedfoundation.example
+R031,C029,skylineestate.example,Domain,12,"Rs 3,300",8/27/2026,8/27/2025,Active,sky@skylineestate.example
+R032,C030,,Email,12,6000,8/17/2025,8/17/2026,Active,user@orbitmedia.example
+R033,C002,karimfoods.example,Domain,12,3200,8/15/2023,8/15/2026,Active,info@karimfoods.example
+R034,C031,pakcoders.example,Hosting,12,"Rs. 13,200",11/30/2025,11/30/2026,active,dev@pakcoders.example

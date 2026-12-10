@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import date
 
 # Dynamic insert of folder root level
-sys.path.insert(0, "/content/drive/MyDrive/Techabout ")
+sys.path.insert(0, "/content/drive/MyDrive/Techabout /Part_B_Scraper_Audit")
 from techi_audit import parse_article_date
 
 def test_iso_date():

@@ -23,7 +23,7 @@ MAX_CANDIDATES = 40
 REQUEST_INTERVAL = 1.0
 CACHE_DAYS = 7
 
-BASE_DIR = Path("/content/drive/MyDrive/Techabout ")
+BASE_DIR = Path("/content/drive/MyDrive/Techabout /Part_B_Scraper_Audit")
 CACHE_DIR = BASE_DIR / "techi_cache"
 OUTPUT_FILE = BASE_DIR / "techi_articles.csv"
 CACHE_DIR.mkdir(exist_ok=True, parents=True)

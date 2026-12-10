@@ -3,7 +3,7 @@ import sys
 import os
 
 # Append active base directory to import clean.py
-sys.path.append('/content/drive/MyDrive/Techabout ')
+sys.path.append('/content/drive/MyDrive/Techabout /Part_A_Data_Cleaning')
 from clean import normalize_domain, parse_money, normalize_cycle, normalize_status
 
 class TestCleaningPipeline(unittest.TestCase):
