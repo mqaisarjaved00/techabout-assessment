@@ -1,0 +1,149 @@
+record_id,field,raw_value,problem,action_taken
+R001,amount,"PKR 12,500",Amount parsed,Changed to 12500.00
+R001,registered_on,8/5/2024,Date converted,Changed to 2024-08-05
+R001,renews_on,8/5/2026,Date converted,Changed to 2026-08-05
+R002,domain,HTTPS://WWW.Karimfoods.example/,Domain normalized,Changed to karimfoods.example
+R002,billing_cycle,12 months,Cycle converted,Changed to 12
+R002,amount,Rs. 3200,Amount parsed,Changed to 3200.00
+R002,registered_on,15/08/2023,Date converted,Changed to 2023-08-15
+R002,renews_on,15/08/2026,Date converted,Changed to 2026-08-15
+R002,status,active,Status standardized,Changed to Active
+R003,domain,www.punjabtex.example,Domain normalized,Changed to punjabtex.example
+R003,billing_cycle,yearly,Cycle converted,Changed to 12
+R003,amount,"8,500/-",Amount parsed,Changed to 8500.00
+R003,registered_on,8/20/2025,Date converted,Changed to 2025-08-20
+R003,renews_on,8/20/2026,Date converted,Changed to 2026-08-20
+R003,status,ACTIVE,Status standardized,Changed to Active
+R004,amount,â¨1500,Amount parsed,Changed to blank
+R004,registered_on,3-Jan-25,Date converted,Changed to blank
+R004,renews_on,3-Aug-26,Date converted,Changed to blank
+R004,renews_on,3-Aug-26,Missing or impossible renewal date,Dropped row: renewal date is required
+R004,registered_on,3-Jan-25,Invalid registration date,Set registration date blank; retained row
+R004,amount,â¨1500,Unparseable amount,Set amount_pkr blank; exclude from payable total
+R005,domain,http://margallatravels.example/home,Domain normalized,Changed to margallatravels.example
+R005,billing_cycle,annual,Cycle converted,Changed to 12
+R005,amount,"Rs 18,000",Amount parsed,Changed to 18000.00
+R005,registered_on,25/12/2025,Date converted,Changed to 2025-12-25
+R005,renews_on,12/25/2026,Date converted,Changed to 2026-12-25
+R006,domain,ravibooks.example.,Domain normalized,Changed to ravibooks.example
+R006,billing_cycle,24,Cycle converted,Changed to blank
+R006,amount,"6,400",Amount parsed,Changed to 6400.00
+R006,registered_on,9/2/2024,Date converted,Changed to 2024-09-02
+R006,renews_on,9/2/2026,Date converted,Changed to 2026-09-02
+R006,billing_cycle,24,Unknown billing cycle,Set billing_cycle_months blank
+R007,domain,SehatPharma.Example,Domain normalized,Changed to sehatpharma.example
+R007,billing_cycle,quarterly,Cycle converted,Changed to 3
+R007,amount,PKR 15000.00,Amount parsed,Changed to 15000.00
+R007,registered_on,10-Feb-25,Date converted,Changed to blank
+R007,renews_on,8/10/2026,Date converted,Changed to 2026-08-10
+R007,registered_on,10-Feb-25,Invalid registration date,Set registration date blank; retained row
+R008,amount,"22,000",Amount parsed,Changed to 22000.00
+R008,registered_on,18/08/2024,Date converted,Changed to 2024-08-18
+R008,renews_on,18/08/2026,Date converted,Changed to 2026-08-18
+R009,amount,"-4,500",Amount parsed,Changed to -4500.00
+R009,registered_on,12/8/2025,Date converted,Changed to 2025-12-08
+R009,renews_on,8/12/2026,Date converted,Changed to 2026-08-12
+R010,amount,"PKR 24,000",Amount parsed,Changed to 24000.00
+R010,registered_on,8/25/2025,Date converted,Changed to 2025-08-25
+R010,renews_on,8/25/2026,Date converted,Changed to 2026-08-25
+R011,domain,www.falconlogistics.example,Domain normalized,Changed to falconlogistics.example
+R011,service,hosting,Service standardized,Changed to Hosting
+R011,amount,"PKR 26,500",Amount parsed,Changed to 26500.00
+R011,registered_on,25/08/2025,Date converted,Changed to 2025-08-25
+R011,renews_on,25/08/2026,Date converted,Changed to 2026-08-25
+R012,amount,USD 45,Amount parsed,Changed to blank
+R012,registered_on,8/28/2025,Date converted,Changed to 2025-08-28
+R012,renews_on,8/28/2026,Date converted,Changed to 2026-08-28
+R012,amount,USD 45,Foreign currency (USD),Set amount_pkr blank; exclude from payable total
+R013,registered_on,8/14/2025,Date converted,Changed to 2025-08-14
+R013,renews_on,8/14/2026,Date converted,Changed to 2026-08-14
+R013,amount,,Missing amount,Set amount_pkr blank; exclude from payable total
+R014,billing_cycle,monthly,Cycle converted,Changed to 1
+R014,amount,Rs.2000,Amount parsed,Changed to 2000.00
+R014,registered_on,7/1/2025,Date converted,Changed to 2025-07-01
+R014,renews_on,5/8/2026,Date converted,Changed to 2026-05-08
+R015,amount,3500,Amount parsed,Changed to 3500.00
+R015,registered_on,31/01/2025,Date converted,Changed to 2025-01-31
+R015,renews_on,31/02/2026,Date converted,Changed to blank
+R015,renews_on,31/02/2026,Missing or impossible renewal date,Dropped row: renewal date is required
+R016,amount,"PKR 11,000",Amount parsed,Changed to 11000.00
+R016,registered_on,2025-13-05,Date converted,Changed to blank
+R016,renews_on,2026-13-05,Date converted,Changed to blank
+R016,renews_on,2026-13-05,Missing or impossible renewal date,Dropped row: renewal date is required
+R016,registered_on,2025-13-05,Invalid registration date,Set registration date blank; retained row
+R017,amount,"PKR 12,500",Amount parsed,Changed to 12500.00
+R017,registered_on,8/5/2024,Date converted,Changed to 2024-08-05
+R017,renews_on,8/5/2026,Date converted,Changed to 2026-08-05
+R018,domain,https://hunzacrafts.example?ref=ad,Domain normalized,Changed to hunzacrafts.example
+R018,billing_cycle,1 year,Cycle converted,Changed to 12
+R018,amount,"Rs 2,900",Amount parsed,Changed to 2900.00
+R018,registered_on,30-08-2024,Date converted,Changed to 2024-08-30
+R018,renews_on,30-08-2026,Date converted,Changed to 2026-08-30
+R019,amount,"45,000",Amount parsed,Changed to 45000.00
+R019,registered_on,3/1/2026,Date converted,Changed to 2026-03-01
+R019,renews_on,9/1/2026,Date converted,Changed to 2026-09-01
+R020,domain,lahore opticals.example,Domain normalized,Changed to blank
+R020,amount,9000,Amount parsed,Changed to 9000.00
+R020,registered_on,8/19/2025,Date converted,Changed to 2025-08-19
+R020,renews_on,8/19/2026,Date converted,Changed to 2026-08-19
+R020,domain,lahore opticals.example,Missing or invalid domain,Dropped row: canonical domain is required
+R021,amount,"Rs 7,500",Amount parsed,Changed to 7500.00
+R021,registered_on,9/3/2025,Date converted,Changed to 2025-09-03
+R021,renews_on,9/3/2026,Date converted,Changed to 2026-09-03
+R022,amount,"PKR 30,000",Amount parsed,Changed to 30000.00
+R022,registered_on,8/2/2025,Date converted,Changed to 2025-08-02
+R022,renews_on,8/2/2026,Date converted,Changed to 2026-08-02
+R023,domain,www.apexacademy.example/,Domain normalized,Changed to apexacademy.example
+R023,billing_cycle,3 months,Cycle converted,Changed to 3
+R023,amount,4500,Amount parsed,Changed to 4500.00
+R023,registered_on,5/22/2026,Date converted,Changed to 2026-05-22
+R023,renews_on,22-Aug-26,Date converted,Changed to blank
+R023,renews_on,22-Aug-26,Missing or impossible renewal date,Dropped row: renewal date is required
+R024,amount,Rs 3000,Amount parsed,Changed to 3000.00
+R024,registered_on,11/15/2025,Date converted,Changed to 2025-11-15
+R024,renews_on,11/15/2026,Date converted,Changed to 2026-11-15
+R024,contact_email,,Missing email,Set contact_email blank
+R025,amount,"â¨ 14,750",Amount parsed,Changed to blank
+R025,registered_on,29/02/2025,Date converted,Changed to blank
+R025,renews_on,8/29/2026,Date converted,Changed to 2026-08-29
+R025,registered_on,29/02/2025,Invalid registration date,Set registration date blank; retained row
+R025,amount,"â¨ 14,750",Unparseable amount,Set amount_pkr blank; exclude from payable total
+R026,amount,"5,000",Amount parsed,Changed to 5000.00
+R026,registered_on,7/31/2026,Date converted,Changed to 2026-07-31
+R026,renews_on,31/08/2026,Date converted,Changed to 2026-08-31
+R026,status,suspended,Status standardized,Changed to Suspended
+R027,amount,2800,Amount parsed,Changed to 2800.00
+R027,registered_on,12/25/2025,Date converted,Changed to 2025-12-25
+R027,renews_on,25/12/2026,Date converted,Changed to 2026-12-25
+R028,domain,WWW.NEXAFIT.EXAMPLE,Domain normalized,Changed to nexafit.example
+R028,amount,"PKR 16,000",Amount parsed,Changed to 16000.00
+R028,registered_on,8/9/2025,Date converted,Changed to 2025-08-09
+R028,renews_on,8/9/2026,Date converted,Changed to 2026-08-09
+R028,contact_email,Gym@NexaFit.Example,Email normalized,Changed to gym@nexafit.example
+R029,amount,N/A,Amount parsed,Changed to blank
+R029,registered_on,10/1/2025,Date converted,Changed to 2025-10-01
+R029,renews_on,10/1/2026,Date converted,Changed to 2026-10-01
+R029,amount,N/A,Unparseable amount,Set amount_pkr blank; exclude from payable total
+R030,amount,0,Amount parsed,Changed to 0.00
+R030,registered_on,8/21/2025,Date converted,Changed to 2025-08-21
+R030,renews_on,8/21/2026,Date converted,Changed to 2026-08-21
+R030,amount,0,Zero-value renewal,Retain as zero; exclude from positive payable total
+R031,amount,"Rs 3,300",Amount parsed,Changed to 3300.00
+R031,registered_on,8/27/2026,Date converted,Changed to 2026-08-27
+R031,renews_on,8/27/2025,Date converted,Changed to 2025-08-27
+R031,registered_on,8/27/2026,Registration date is after renewal date,Retain dates but flag chronology
+R032,amount,6000,Amount parsed,Changed to 6000.00
+R032,registered_on,8/17/2025,Date converted,Changed to 2025-08-17
+R032,renews_on,8/17/2026,Date converted,Changed to 2026-08-17
+R032,domain,,Missing or invalid domain,Dropped row: canonical domain is required
+R033,amount,3200,Amount parsed,Changed to 3200.00
+R033,registered_on,8/15/2023,Date converted,Changed to 2023-08-15
+R033,renews_on,8/15/2026,Date converted,Changed to 2026-08-15
+R034,amount,"Rs. 13,200",Amount parsed,Changed to 13200.00
+R034,registered_on,11/30/2025,Date converted,Changed to 2025-11-30
+R034,renews_on,11/30/2026,Date converted,Changed to 2026-11-30
+R034,status,active,Status standardized,Changed to Active
+R017,record,"{'record_id': 'R017', 'customer_id': 'C001', 'domain': 'alnoortraders.example', 'service': 'Hosting', 'billing_cycle_months': 12, 'amount_pkr': '12500.00', 'registered_on': '2024-08-05', 'renews_on': '2026-08-05', 'status': 'Active', 'contact_email': 'accounts@alnoortraders.example'}",Duplicate of R001 after normalization,Merged into R001
+R033,record,"{'record_id': 'R033', 'customer_id': 'C002', 'domain': 'karimfoods.example', 'service': 'Domain', 'billing_cycle_months': 12, 'amount_pkr': '3200.00', 'registered_on': '2023-08-15', 'renews_on': '2026-08-15', 'status': 'Active', 'contact_email': 'info@karimfoods.example'}",Duplicate of R002 after normalization,Merged into R002
+R010,amount_pkr,24000.00,Potential duplicate with conflicting amounts,Retained both; flagged for manual verification
+R011,amount_pkr,26500.00,Potential duplicate with conflicting amounts,Retained both; flagged for manual verification
